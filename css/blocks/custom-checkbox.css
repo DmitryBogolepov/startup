@@ -1,0 +1,118 @@
+.custom-checkbox {
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    margin: 0 0 28px;
+    height: 20px;
+}
+
+.custom-checkbox__input {
+    position: absolute;
+    opacity: 0;
+}
+
+.custom-checkbox__text {
+    padding-left: 40px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    color: #000000;
+}
+.request__group-inner .custom-checkbox__text {
+    color: #9B9B9B;
+    font-size: 12px;
+}
+
+.custom-checkbox__text::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #999;
+    border-radius: 3px;
+}
+
+.custom-checkbox__text::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 3px;
+    width: 12px;
+    height: 8px;
+    border: 2px solid blue;
+    border-bottom: none;
+    border-left: none;
+    transform: rotate(130deg);
+    opacity: 0;
+}
+
+.custom-checkbox__underline {
+    text-decoration: underline;
+}
+
+.custom-checkbox__input:checked+.custom-checkbox__text::before {
+    border: 1px solid blue;
+}
+
+.custom-checkbox__input:checked+.custom-checkbox__text::after {
+    opacity: 1;
+}
+
+.custom-checkbox__input:focus-visible+.custom-checkbox__text {
+    outline: 2px solid blue;
+    outline-offset: 4px;
+}
+
+.custom-checkbox__input:hover:not(:checked)+.custom-checkbox__text::before {
+    border: 1px solid blue;
+}
+
+/*.custom-checkbox__label {*/
+/*    user-select: none;*/
+/*    cursor: pointer;*/
+/*    color: #000000;*/
+/*    font-weight: 400;*/
+/*    font-size: 16px;*/
+/*    line-height: 1.2;*/
+/*    padding: 0 0 0 40px;*/
+/*}*/
+
+/*.custom-checkbox__label::before {*/
+/*    content: "";*/
+/*    width: 20px;*/
+/*    height: 20px;*/
+/*    border: 1px solid #ACB5BD;*/
+/*    border-radius: 4px;*/
+/*    position: absolute;*/
+/*    left: 0;*/
+/*}*/
+
+/*.custom-checkbox__label--active::before {*/
+/*    border-color: #1919EF;*/
+/*    background-image: url("../../images/tick1.svg");*/
+/*    background-repeat: no-repeat;*/
+/*    background-position: center;*/
+/*}*/
+
+/*.custom-checkbox__label--small {*/
+/*    font-size: 12px;*/
+/*    color: #9B9B9B;*/
+/*}*/
+
+/*.custom-checkbox__underline {*/
+/*    position: relative;*/
+/*}*/
+
+/*.custom-checkbox__underline::before {*/
+/*    position: absolute;*/
+/*    content: "";*/
+/*    width: 100%;*/
+/*    height: 1px;*/
+/*    background-color: #9B9B9B;*/
+/*    bottom: 0;*/
+/*    cursor: pointer;*/
+/*}*/
+

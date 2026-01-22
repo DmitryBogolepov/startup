@@ -1,0 +1,53 @@
+.custom-input {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 560px;
+}
+
+.custom-input--long {
+   width: 1200px;
+}
+
+.custom-input__field {
+  outline: none;
+  border: none;
+  font-family: inherit;
+  padding: 0 32px 12px 0;
+  font-size: 18px;
+  line-height: 1.2;
+  border-bottom: 1px solid #CACACA;
+  margin: 0 0 39px;
+}
+
+.custom-input__field::placeholder {
+  color: #9B9B9B;
+}
+
+.custom-input__label {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.2;
+  color: #1919EF;
+  margin: 0 0 4px;
+}
+
+.custom-input__field--long {
+  width: 1200px;
+}
+
+.custom-input__icon {
+  position: absolute;
+  top: 20%;
+  right: 0;
+  color: #CACACA;
+}
+
+.custom-input__icon--link {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-bottom: 12px;
+}
+

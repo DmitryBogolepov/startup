@@ -1,0 +1,8 @@
+.arrow-up {
+    background-color: #F6F6F6;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    position: relative;
+    left: 100%;
+}
